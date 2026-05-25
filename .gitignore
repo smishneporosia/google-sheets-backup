@@ -1,0 +1,8 @@
+token.json
+credentials.json
+secret/
+.env
+backup.log
+venv/
+__pycache__/
+.idea/
